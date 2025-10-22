@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description>Testing Data Form Submit</description>
+   <name>Test-Data-Form</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>b283f16f-64a2-491f-bab8-79839d4e12f8</dataFileGUID>
+   <dataSourceUrl>D:\Fazrirama\DOKUMEN LAIN\RR\Lawencon\CASE 01\automation-pratice-form\Data Files\Test-Data-Forms.xlsx</dataSourceUrl>
+   <driver>ExcelFile</driver>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName>Test Case</sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

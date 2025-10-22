@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>008. Test Suite - TC_Neg_007</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>7e41dd64-88e7-4650-a41f-cf65e792b9f3</testSuiteGuid>
+   <testCaseLink>
+      <guid>30a57069-dc8e-4b1d-bddd-6bedf1594b86</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <iterationNameVariable>
+         <defaultValue>''</defaultValue>
+         <description>Variable First Name</description>
+         <id>5e52dab4-4e6b-4b1e-91db-147e4ef99f7e</id>
+         <masked>false</masked>
+         <name>varFirstName</name>
+      </iterationNameVariable>
+      <testCaseId>Test Cases/TC-Form Submit-001</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>f6a93a05-9c81-4fb1-a07e-b33d320fb181</id>
+         <iterationEntity>
+            <iterationType>SPECIFIC</iterationType>
+            <value>8</value>
+         </iterationEntity>
+         <testDataId>Data Files/Test-Data-Form</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>First Name</value>
+         <variableId>5e52dab4-4e6b-4b1e-91db-147e4ef99f7e</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Last Name</value>
+         <variableId>1ed5d018-8400-4853-8718-1079b4053dc4</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Email</value>
+         <variableId>f1313867-bf55-44dc-9010-a90c0c67d510</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Gender</value>
+         <variableId>2af832bd-4988-4c71-9a74-0cca2812b3d1</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Mobile</value>
+         <variableId>c4c8109c-39ed-40bd-8da5-56d9b5f3be02</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Date Of Birth</value>
+         <variableId>03406926-5964-4836-a80b-f8b923867df3</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Subjects</value>
+         <variableId>98257620-de07-433a-939e-16ee0cbae7ae</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Hobbies</value>
+         <variableId>6985a49d-7619-42ec-860d-ac16863c963b</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>PicturePath</value>
+         <variableId>de8d314d-6fe0-4a7f-991b-4cc2af3423ce</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>State</value>
+         <variableId>50e57820-82aa-4420-9207-50c1517da7e3</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>City</value>
+         <variableId>93be6252-9d8a-4070-ab04-41a5cc0622d8</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Expected</value>
+         <variableId>dbb208da-2db3-47cf-b2e7-fdd8b4370649</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Test Case ID</value>
+         <variableId>e32a17b2-709c-48cf-8214-0d1e9c59a10b</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f6a93a05-9c81-4fb1-a07e-b33d320fb181</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Current Address</value>
+         <variableId>045f2df3-7bc2-4583-a89f-5a9e1b32ef85</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>
